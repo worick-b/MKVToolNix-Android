@@ -142,7 +142,6 @@ jobs:
             --without-gettext \
             --disable-update-check \
             --disable-debug \
-            --disable-precompiled-headers \
             CPPFLAGS="-I$PREFIX/include" \
             CXXFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIE" \
             LDFLAGS="-L$PREFIX/lib -pie -Wl,--gc-sections -Wl,-z,max-page-size=16384 -s -nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic" \
