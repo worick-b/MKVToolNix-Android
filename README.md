@@ -1,17 +1,20 @@
 #### `~Baby Don’t Hurt Me`
 
-## Features
+| Worick B. — MKVToolNix Android |
+| :--- |
+| Precompiled, standalone `libmkvmerge.so` binary for Android. Built for instant, lossless Matroska (`.mkv`) remuxing via CLI without root or GUI overhead. |
 
-| Feature | Details |
+## ✨ Features
+
+| Feature | What it does |
 | :--- | :--- |
-| **Offline & Ready** | Static lib (`libmkvmerge.so`) and no Qt/GUI overhead (`--disable-qt`)<br>Runs directly via CLI / `ProcessBuilder` on Android without root |
-| **Fast Matroska (MKV)** | Remux file into `.mkv` container without re-encoding |
-| **No Quality Loss** | Simply repackages the original streams without converting or re-rendering, making the process instantaneous |
-| **It's** | `A personal project, don't expect a dev master blaster (12" Version)`. |
+| **Offline & Standalone** | Static `libmkvmerge.so` with no Qt/GUI overhead (`--disable-qt`); runs via CLI or `ProcessBuilder` without root. |
+| **Lossless & Instant** | Remuxes streams into `.mkv` containers without re-encoding, preserving 100% of the original quality. |
+| **Disclaimer** | `A personal project, don't expect a dev master blaster (12" Version)`. |
 
-## License
+## ⚖️ License
 
-| Component | License Details |
+| Component | License |
 | :--- | :--- |
-| **MKVMerge Binary (`libmkvmerge.so`)** | Licensed under the **GNU General Public License v2.0 (GPLv2)**, following the upstream [MKVToolNix](https://mkvtoolnix.download) license. |
-| **Bundled Static Libraries** | Includes open-source components under permissive licenses (`BSD-3-Clause` for `libogg`, `libvorbis`, and `pcre2`; `MIT` for `fmt`, `pugixml`, and `nlohmann-json`; `Boost Software License 1.0`). |
+| **`libmkvmerge.so`** | **GNU GPLv2**, following upstream [MKVToolNix](https://mkvtoolnix.download). |
+| **Static Libraries** | **BSD-3-Clause** (`libogg`, `libvorbis`, `pcre2`), **MIT** (`fmt`, `pugixml`, `nlohmann-json`), and **Boost 1.0**. |
