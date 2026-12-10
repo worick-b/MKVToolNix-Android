@@ -52,7 +52,7 @@ jobs:
           export RANLIB=$TOOLCHAIN/bin/llvm-ranlib
           export STRIP=$TOOLCHAIN/bin/llvm-strip
           export CFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIC"
-          export CXXFLAGS="$CFLAGS -fno-rtti"
+          export CXXFLAGS="$CFLAGS"
           GH="https://github.com"
 
           mkdir -p $PREFIX/include $PREFIX/lib/pkgconfig
@@ -144,7 +144,7 @@ jobs:
             --disable-debug \
             --disable-precompiled-headers \
             CPPFLAGS="-I$PREFIX/include" \
-            CXXFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -fno-rtti -ffunction-sections -fdata-sections -fPIE" \
+            CXXFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIE" \
             LDFLAGS="-L$PREFIX/lib -pie -Wl,--gc-sections -Wl,-z,max-page-size=16384 -s -nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic" \
             LIBS="-nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic"
 
