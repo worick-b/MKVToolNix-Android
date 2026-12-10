@@ -1,6 +1,6 @@
 #### `~Baby Don’t Hurt Me`
 
-| Worick B. — MKVToolNix Android |
+| Worick B. — MKVToolNix 57.0.0 Android |
 | :--- |
 | Precompiled, standalone `libmkvmerge.so` binary for Android. Built for instant, lossless Matroska (`.mkv`) remuxing via CLI without root or GUI overhead. |
 
