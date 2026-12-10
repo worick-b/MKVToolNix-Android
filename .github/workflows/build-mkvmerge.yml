@@ -143,9 +143,9 @@ jobs:
             --disable-update-check \
             --disable-debug \
             CPPFLAGS="-I$PREFIX/include" \
-            CXXFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIE" \
+            CXXFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIE -Wno-invalid-utf8" \
             LDFLAGS="-L$PREFIX/lib -pie -Wl,--gc-sections -Wl,-z,max-page-size=16384 -s -nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic" \
-            LIBS="-nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic -Wno-invalid-utf8"
+            LIBS="-nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic"
 
           find . -name "*.rb" -o -name "Rakefile" | xargs sed -i 's/\.exists?/\.exist?/g'
           rake -j$(nproc) apps:mkvmerge
