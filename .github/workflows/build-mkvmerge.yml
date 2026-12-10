@@ -52,7 +52,7 @@ jobs:
           export RANLIB=$TOOLCHAIN/bin/llvm-ranlib
           export STRIP=$TOOLCHAIN/bin/llvm-strip
           export CFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIC"
-          export CXXFLAGS="$CFLAGS"
+          export CXXFLAGS="$CFLAGS -fno-rtti"
           GH="https://github.com"
 
           mkdir -p $PREFIX/include $PREFIX/lib/pkgconfig
