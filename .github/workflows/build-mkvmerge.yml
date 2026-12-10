@@ -154,7 +154,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: mkvmerge-v57.0.0
-          name: "MKVMerge 57.0.0 Static Android"
+          name: "Build"
           body: |
-            Binário estático do `mkvmerge` (`libmkvmerge.so`) (`arm64-v8a` e `armeabi-v7a`, API 28+) para remuxing rápido de contêineres MKV via CLI/subprocess sem root.
+            MKVMerge 57.0.0 Static
           files: MKVToolNix-57.0.0-Android-${{ matrix.abi }}.zip
