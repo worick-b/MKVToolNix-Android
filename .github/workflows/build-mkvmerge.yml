@@ -51,8 +51,8 @@ jobs:
           export CXX=$TOOLCHAIN/bin/${{ matrix.clang_target }}-clang++
           export RANLIB=$TOOLCHAIN/bin/llvm-ranlib
           export STRIP=$TOOLCHAIN/bin/llvm-strip
-          export CFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIC"
-          export CXXFLAGS="$CFLAGS -fno-rtti"
+          export CFLAGS="-Os -pipe -fno-rtti -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIC -Wno-invalid-utf8"
+          export CXXFLAGS="$CFLAGS"
           GH="https://github.com"
 
           mkdir -p $PREFIX/include $PREFIX/lib/pkgconfig
@@ -146,7 +146,7 @@ jobs:
             CPPFLAGS="-I$PREFIX/include" \
             CXXFLAGS="-Os -pipe -fno-math-errno -fno-trapping-math -ffunction-sections -fdata-sections -fPIE" \
             LDFLAGS="-L$PREFIX/lib -pie -Wl,--gc-sections -Wl,-z,max-page-size=16384 -s -nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic" \
-            LIBS="-nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic"
+            LIBS="-nostdlib++ -Wl,-Bstatic -lc++_static -lc++abi -Wl,-Bdynamic -Wno-invalid-utf8"
 
           find . -name "*.rb" -o -name "Rakefile" | xargs sed -i 's/\.exists?/\.exist?/g'
           rake -j$(nproc) apps:mkvmerge
